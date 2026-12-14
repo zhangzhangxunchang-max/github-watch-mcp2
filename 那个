@@ -1,0 +1,10 @@
+github-watch-mcp2
+├── README.md
+├── package.json
+├── Dockerfile
+├── render.yaml
+├── src
+│   └── index.js
+└── .github
+    └── workflows
+        └── ci.yml
